@@ -1,0 +1,12 @@
+{
+  "users": [
+    {"email": "free@example.com", "password": "demo-free", "plan": "free"},
+    {"email": "premium@example.com", "password": "demo-premium", "plan": "premium"}
+  ],
+  "titles": [
+    {"id": 1, "name": "Mar Abierto", "type": "movie", "premium": false},
+    {"id": 2, "name": "La Terminal Norte", "type": "series", "premium": true},
+    {"id": 3, "name": "Noticias del Puerto", "type": "live", "premium": false},
+    {"id": 4, "name": "Mar de Fondo", "type": "series", "premium": true}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "required": ["total", "items"],
+  "properties": {
+    "total": {"type": "integer"},
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "type", "premium"],
+        "properties": {
+          "id": {"type": "integer"},
+          "name": {"type": "string"},
+          "type": {"enum": ["movie", "series", "live"]},
+          "premium": {"type": "boolean"}
+        }
+      }
+    }
+  }
+}
